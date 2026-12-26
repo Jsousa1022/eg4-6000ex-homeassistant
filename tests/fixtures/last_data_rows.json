@@ -1,0 +1,23 @@
+[
+  {"title": "Timestamp", "val": "2026-10-13 17:22:30"},
+  {"title": "Grid voltage", "unit": "V", "val": "241.2"},
+  {"title": "Grid frequency", "unit": "Hz", "val": "60.01"},
+  {"title": "AC output voltage", "unit": "V", "val": "240.8"},
+  {"title": "AC output frequency", "unit": "Hz", "val": "60.00"},
+  {"title": "AC output active power", "unit": "W", "val": "1154"},
+  {"title": "AC output apparent power", "unit": "VA", "val": "1210"},
+  {"title": "Output load percent", "unit": "%", "val": "19"},
+  {"title": "Battery capacity", "unit": "%", "val": "86"},
+  {"title": "Battery voltage", "unit": "V", "val": "53.4"},
+  {"title": "Battery charging current", "unit": "A", "val": "12"},
+  {"title": "Battery discharging current", "unit": "A", "val": "0"},
+  {"title": "PV1 Input voltage", "unit": "V", "val": "312.5"},
+  {"title": "PV2 Input voltage", "unit": "V", "val": "298.1"},
+  {"title": "PV1 Input Power", "unit": "W", "val": "1420"},
+  {"title": "PV2 Input Power", "unit": "W", "val": "980"},
+  {"title": "Today generation", "unit": "Wh", "val": "8450"},
+  {"title": "Total generation", "unit": "kWh", "val": "9984.879"},
+  {"title": "AC Output Rating Voltage", "unit": "V", "val": "240.0"},
+  {"title": "Work mode", "val": "Battery"},
+  {"title": "Machine type", "val": "Off Grid"}
+]

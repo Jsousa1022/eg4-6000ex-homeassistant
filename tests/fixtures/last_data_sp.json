@@ -1,0 +1,24 @@
+{
+  "gts": "2026-10-13 17:22:30",
+  "pars": {
+    "gd_": [
+      {"id": "gd_grid_voltage", "par": "Grid voltage", "val": "241.10", "unit": "V"},
+      {"id": "gd_grid_frequency", "par": "Grid frequency", "val": "60.00", "unit": "Hz"}
+    ],
+    "pv_": [
+      {"id": "pv_voltage", "par": "PV Input voltage", "val": "312.50", "unit": "V"},
+      {"id": "pv_output_power", "par": "PV Charging power", "val": "1420.00", "unit": "W"}
+    ],
+    "bt_": [
+      {"id": "bt_battery_capacity", "par": "Battery capacity", "val": "86.00", "unit": "%"},
+      {"id": "bt_battery_voltage", "par": "Battery voltage", "val": "53.40", "unit": "V"},
+      {"id": "bt_charging_current", "par": "Battery charging current", "val": "12.00", "unit": "A"},
+      {"id": "bt_discharge_current", "par": "Battery discharge current", "val": "0.00", "unit": "A"}
+    ],
+    "bc_": [
+      {"id": "bc_load_percent", "par": "Output load percent", "val": "19.00", "unit": "%"},
+      {"id": "bc_output_voltage", "par": "AC output voltage", "val": "240.80", "unit": "V"},
+      {"id": "load_active_power", "par": "AC output active power", "val": "1154", "unit": "W"}
+    ]
+  }
+}

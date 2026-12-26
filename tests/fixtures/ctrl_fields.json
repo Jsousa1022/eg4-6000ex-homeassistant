@@ -1,0 +1,31 @@
+{
+  "field": [
+    {
+      "id": "bse_output_source_priority",
+      "name": "Output source priority",
+      "item": [
+        {"key": "0", "val": "Solar-Utility-Battery"},
+        {"key": "1", "val": "Solar-Battery-Utility"}
+      ]
+    },
+    {
+      "id": "bat_charging_source",
+      "name": "Charger source priority",
+      "item": [
+        {"key": "0", "val": "Solar first"},
+        {"key": "1", "val": "Solar and Utility"},
+        {"key": "2", "val": "Only solar"}
+      ]
+    },
+    {
+      "id": "bat_max_charging_current",
+      "name": "Max charging current",
+      "unit": "A"
+    },
+    {
+      "id": "sys_set_default",
+      "name": "Restore factory defaults",
+      "item": [{"key": "49", "val": "Restore"}]
+    }
+  ]
+}
