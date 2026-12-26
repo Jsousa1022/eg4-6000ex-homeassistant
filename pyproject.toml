@@ -1,0 +1,13 @@
+[project]
+name = "eg4-ex-homeassistant"
+version = "1.0.0"
+description = "Home Assistant custom integration for EG4 6000EX inverters over the EG4 EX / ShineMonitor Wi-Fi cloud"
+requires-python = ">=3.14"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-p no:respx"
+pythonpath = ["."]
+testpaths = ["tests"]

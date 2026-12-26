@@ -1,0 +1,88 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "EG4 EX account",
+        "description": "Enter the username and password you use in the EG4 EX app. The inverter must already appear in that app.",
+        "data": {
+          "username": "Username",
+          "password": "Password",
+          "company_key": "Company key"
+        },
+        "data_description": {
+          "username": "The EG4 EX / ShineMonitor account name or email.",
+          "password": "The password for that account. It is stored in Home Assistant and never written to the logs.",
+          "company_key": "Leave the default unless EG4 or your installer gave you a different key."
+        }
+      },
+      "device": {
+        "title": "Choose inverter",
+        "description": "This account has more than one inverter. Pick the EG4 6000EX to add.",
+        "data": {
+          "device": "Inverter"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "The EG4 EX cloud rejected the saved password. Enter the current password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The EG4 EX cloud rejected that username or password.",
+      "cannot_connect": "Could not reach the EG4 EX / ShineMonitor cloud.",
+      "no_devices": "Signed in, but no inverter was found on this account."
+    },
+    "abort": {
+      "already_configured": "This inverter is already set up.",
+      "reauth_successful": "Signed in again.",
+      "no_devices": "No inverter was found on this account."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "EG4 EX options",
+        "data": {
+          "scan_interval": "Update interval",
+          "enable_writes": "Enable inverter setting writes"
+        },
+        "data_description": {
+          "scan_interval": "The Wi-Fi dongle usually reports about every five minutes. Polling faster than 60 seconds does not make the cloud data fresher.",
+          "enable_writes": "Off by default. When on, Home Assistant can change output priority, charger priority, and charging current. Those actions write to the inverter."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pv1_power": { "name": "PV1 power" },
+      "pv2_power": { "name": "PV2 power" },
+      "pv_power": { "name": "PV power" },
+      "pv1_voltage": { "name": "PV1 voltage" },
+      "pv2_voltage": { "name": "PV2 voltage" },
+      "battery_soc": { "name": "Battery state of charge" },
+      "battery_voltage": { "name": "Battery voltage" },
+      "battery_current": { "name": "Battery current" },
+      "battery_power": { "name": "Battery power" },
+      "ac_input_voltage": { "name": "AC input voltage" },
+      "ac_input_frequency": { "name": "AC input frequency" },
+      "output_power": { "name": "Load power" },
+      "output_apparent_power": { "name": "Load apparent power" },
+      "output_voltage": { "name": "Output voltage" },
+      "output_frequency": { "name": "Output frequency" },
+      "load_percent": { "name": "Load percent" },
+      "pv_energy_today": { "name": "PV energy today" },
+      "pv_energy_total": { "name": "PV energy total" },
+      "status": { "name": "Inverter status" },
+      "fault": { "name": "Fault" },
+      "last_report": { "name": "Last report" }
+    },
+    "binary_sensor": {
+      "problem": { "name": "Problem" },
+      "online": { "name": "Online" }
+    }
+  }
+}
