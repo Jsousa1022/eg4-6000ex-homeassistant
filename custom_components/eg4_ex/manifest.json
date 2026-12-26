@@ -1,0 +1,12 @@
+{
+  "domain": "eg4_ex",
+  "name": "EG4 EX",
+  "codeowners": ["@Jsousa1022"],
+  "config_flow": true,
+  "documentation": "https://github.com/Jsousa1022/eg4-6000ex-homeassistant",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Jsousa1022/eg4-6000ex-homeassistant/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
